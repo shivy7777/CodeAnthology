@@ -1,6 +1,4 @@
-"""Multiply rectangular matrices using the GPU BLAS backend.
-Prepared with AI assistance; verify on a CUDA GPU before recording results.
-"""
+"""GPU matrix multiplication program using CuPy."""
 import numpy as np
 try:
     import cupy as cp
