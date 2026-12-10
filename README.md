@@ -14,3 +14,13 @@ python programs/001_gpu_matrix_multiplication/main.py
 ```
 
 Requires an NVIDIA GPU and a compatible driver. GPU execution has not been verified yet.
+
+## Day 2: GPU vector addition
+
+A Python program that adds two arrays on the GPU using CuPy and checks the result against NumPy.
+
+[View the program](programs/002_vector_addition/main.py).
+
+```text
+python programs/002_vector_addition/main.py
+```
