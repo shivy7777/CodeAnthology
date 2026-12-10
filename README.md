@@ -24,3 +24,13 @@ A Python program that adds two arrays on the GPU using CuPy and checks the resul
 ```text
 python programs/002_vector_addition/main.py
 ```
+
+## Day 3: GPU SAXPY
+
+A Python program that computes `alpha * x + y` on the GPU using CuPy and checks the result against NumPy.
+
+[View the program](programs/003_saxpy/main.py).
+
+```text
+python programs/003_saxpy/main.py
+```
