@@ -34,3 +34,13 @@ A Python program that computes `alpha * x + y` on the GPU using CuPy and checks 
 ```text
 python programs/003_saxpy/main.py
 ```
+
+## Day 4: GPU matrix transpose
+
+A Python program that swaps a matrix's rows and columns on the GPU using CuPy and checks the result against NumPy.
+
+[View the program](programs/004_matrix_transpose/main.py).
+
+```text
+python programs/004_matrix_transpose/main.py
+```
