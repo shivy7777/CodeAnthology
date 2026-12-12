@@ -44,3 +44,13 @@ A Python program that swaps a matrix's rows and columns on the GPU using CuPy an
 ```text
 python programs/004_matrix_transpose/main.py
 ```
+
+## Day 5: GPU elementwise multiplication
+
+A Python program that multiplies corresponding elements of two arrays on the GPU using CuPy and checks the result against NumPy.
+
+[View the program](programs/005_elementwise_multiplication/main.py).
+
+```text
+python programs/005_elementwise_multiplication/main.py
+```
