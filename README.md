@@ -54,3 +54,13 @@ A Python program that multiplies corresponding elements of two arrays on the GPU
 ```text
 python programs/005_elementwise_multiplication/main.py
 ```
+
+## Day 6: GPU array clipping
+
+A Python program that limits array values to a specified range on the GPU using CuPy and checks the result against NumPy.
+
+[View the program](programs/006_array_clipping/main.py).
+
+```text
+python programs/006_array_clipping/main.py
+```
