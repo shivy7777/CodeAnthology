@@ -64,3 +64,13 @@ A Python program that limits array values to a specified range on the GPU using 
 ```text
 python programs/006_array_clipping/main.py
 ```
+
+## Day 7: GPU sum reduction
+
+A Python program that sums an array on the GPU using CuPy and checks the result against NumPy, using double-precision accumulation.
+
+[View the program](programs/007_sum_reduction/main.py).
+
+```text
+python programs/007_sum_reduction/main.py
+```
