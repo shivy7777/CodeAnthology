@@ -74,3 +74,13 @@ A Python program that sums an array on the GPU using CuPy and checks the result 
 ```text
 python programs/007_sum_reduction/main.py
 ```
+
+## Day 8: GPU dot product
+
+A Python program that multiplies corresponding vector elements and sums the products on the GPU using CuPy, then checks the result against NumPy.
+
+[View the program](programs/008_dot_product/main.py).
+
+```text
+python programs/008_dot_product/main.py
+```
