@@ -84,3 +84,13 @@ A Python program that multiplies corresponding vector elements and sums the prod
 ```text
 python programs/008_dot_product/main.py
 ```
+
+## Day 8.5: GPU cosine similarity
+
+A Python program that measures the directional similarity of two nonzero vectors using CuPy and checks the result against NumPy.
+
+[View the program](programs/008_5_cosine_similarity/main.py).
+
+```text
+python programs/008_5_cosine_similarity/main.py
+```
