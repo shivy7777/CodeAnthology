@@ -104,3 +104,13 @@ A Python program that divides a vector by its L2 norm on the GPU using CuPy to g
 ```text
 python programs/009_vector_normalization/main.py
 ```
+
+## Day 10: GPU softmax
+
+A Python program that converts scores into probabilities using CuPy. It subtracts the maximum score before exponentiation to prevent overflow, compares against NumPy, and includes checks for large scores, equal scores, a single element, and a probability sum of 1. Inputs are nonempty, finite 1D floating-point arrays.
+
+[View the program](programs/010_softmax/main.py).
+
+```text
+python programs/010_softmax/main.py
+```
