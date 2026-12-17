@@ -94,3 +94,13 @@ A Python program that measures the directional similarity of two nonzero vectors
 ```text
 python programs/008_5_cosine_similarity/main.py
 ```
+
+## Day 9: GPU vector normalization
+
+A Python program that divides a vector by its L2 norm on the GPU using CuPy to give it unit length. It checks the result against NumPy, verifies unit length, and leaves zero vectors zero.
+
+[View the program](programs/009_vector_normalization/main.py).
+
+```text
+python programs/009_vector_normalization/main.py
+```
