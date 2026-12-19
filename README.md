@@ -114,3 +114,13 @@ A Python program that converts scores into probabilities using CuPy. It subtract
 ```text
 python programs/010_softmax/main.py
 ```
+
+## Day 11: GPU row-wise softmax
+
+A Python program that applies numerically stable softmax independently to each row of a matrix using CuPy. It introduces axis-based reductions and broadcasting with `keepdims`, compares against a NumPy reference, and checks row sums, invariance to row offsets, equal scores, and single-column inputs. Inputs are nonempty, finite 2D floating-point arrays.
+
+[View the program](programs/011_row_softmax/main.py).
+
+```text
+python programs/011_row_softmax/main.py
+```
